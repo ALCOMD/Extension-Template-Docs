@@ -78,7 +78,7 @@ SHA256SUMS.txt
 | `displayName / description / keywords` | 显示名称、简介和关键词 |
 | `author.name / email / url` | 作者与公开邮箱必填，主页选填。 |
 | `localizations` | 各语言的 displayName、description |
-| `license / licensesUrl` | 许可证标识或附带 LICENSE.md，可填详情链接。 |
+| `license / licensesUrl` | 填写 SPDX 表达式（如 `MIT OR Apache-2.0`）或提供 `extension/LICENSE.md`。更换示例许可时同步修改两处。详情链接可选。 |
 | `installation_terms.title / text` | 可选的安装条款标题及正文 |
 | `resources.catalog` | resources/catalog.json 需含 repositories 和 templates 两个数组，合计至少一项。 |
 | `repositories[].key / url` | 唯一键及 HTTPS 软件包仓库地址 |

@@ -78,7 +78,7 @@ SHA256SUMS.txt
 | `displayName / description / keywords` | 顯示名稱、簡介與關鍵字 |
 | `author.name / email / url` | 作者及公開電子郵件必填，網址選填。 |
 | `localizations` | 各語言的 displayName、description |
-| `license / licensesUrl` | 授權識別碼或附上 LICENSE.md。可填詳細網址。 |
+| `license / licensesUrl` | 填寫 SPDX 表達式（例如 `MIT OR Apache-2.0`）或提供 `extension/LICENSE.md`。更換範例授權時請一併更新兩處。詳細資訊連結為選填。 |
 | `installation_terms.title / text` | 選用的安裝條款標題與內文 |
 | `resources.catalog` | resources/catalog.json 需含 repositories 與 templates 兩個陣列，合計至少一筆。 |
 | `repositories[].key / url` | 唯一鍵與 HTTPS 套件庫網址 |

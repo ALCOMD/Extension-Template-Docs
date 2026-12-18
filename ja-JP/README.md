@@ -78,7 +78,7 @@ source.json がなければサイトのみスキップし、設定不正なら�
 | `displayName / description / keywords` | 表示名、概要、キーワード |
 | `author.name / email / url` | 作者名と公開メールは必須。URL は任意。 |
 | `localizations` | 言語タグ別の displayName、description |
-| `license / licensesUrl` | ライセンス名または LICENSE.md。詳細 URL は任意。 |
+| `license / licensesUrl` | `MIT OR Apache-2.0` などの SPDX 式を指定するか、`extension/LICENSE.md` を同梱します。サンプルのライセンスを変更する際は両方を更新してください。詳細 URL は任意です。 |
 | `installation_terms.title / text` | 任意のインストール規約の題名と本文 |
 | `resources.catalog` | resources/catalog.json に repositories と templates の両配列を置き、合計 1 件以上とします。 |
 | `repositories[].key / url` | 一意のキーと HTTPS URL |

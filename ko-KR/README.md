@@ -78,7 +78,7 @@ source.json이 없으면 웹사이트만 건너뜁니다. 잘못된 설정은 �
 | `displayName / description / keywords` | 표시 이름, 요약, 키워드 |
 | `author.name / email / url` | 작성자와 공개 이메일 필수. 홈페이지 선택. |
 | `localizations` | 언어 태그별 displayName 또는 description |
-| `license / licensesUrl` | 라이선스 이름 또는 LICENSE.md. 상세 URL은 선택. |
+| `license / licensesUrl` | `MIT OR Apache-2.0` 같은 SPDX 표현식을 입력하거나 `extension/LICENSE.md`를 포함하세요. 예제 라이선스를 변경할 때는 두 곳 모두 수정하세요. 상세 URL은 선택 사항입니다. |
 | `installation_terms.title / text` | 선택적 설치 약관 제목과 본문 |
 | `resources.catalog` | resources/catalog.json에 repositories와 templates 배열을 모두 넣고 합계 한 개 이상 등록하세요. |
 | `repositories[].key / url` | 고유 키와 HTTPS 저장소 주소 |

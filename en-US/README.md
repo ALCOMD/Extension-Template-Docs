@@ -78,7 +78,7 @@ A missing source.json skips the website only. Invalid configuration fails. The s
 | `displayName / description / keywords` | Display name, summary and keywords |
 | `author.name / email / url` | Author and public email required. Homepage optional. |
 | `localizations` | Locale → displayName and/or description |
-| `license / licensesUrl` | License identifier or include LICENSE.md. Optional details URL. |
+| `license / licensesUrl` | Use an SPDX expression such as `MIT OR Apache-2.0` or include `extension/LICENSE.md`. Update both together when changing the example license. The details URL is optional. |
 | `installation_terms.title / text` | Optional installation terms and title |
 | `resources.catalog` | resources/catalog.json. Include repositories and templates arrays. At least one entry overall. |
 | `repositories[].key / url` | Unique key and HTTPS repository URL |
