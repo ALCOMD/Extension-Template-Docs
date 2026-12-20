@@ -64,7 +64,9 @@ SHA256SUMS.txt
 | `author.name / email / url` | 發佈者、滑鼠懸停時顯示的公開電子郵件、首頁 |
 | `siteUrl / infoLink.url / infoLink.text` | 網站根網址、按鈕連結與標籤 |
 | `bannerUrl / bannerDarkUrl / faviconUrl / faviconDarkUrl` | 深淺橫幅和圖示，使用 website/ 相對路徑或 HTTPS 網址 |
-| `theme.color / theme.variant` | 種子色與配色，例如 #6CB6FF 和 tonal-spot |
+| `theme` | 省略或填入 `{}` 時，使用預設種子色 `#6CB6FF` 和配色方案 `vibrant`。 |
+| `theme.color` | 主題物件非空時必填。使用六位十六進位種子色，例如 `#5AC4A3`。 |
+| `theme.variant` | 選填。只填顏色時使用調性點綴（`tonal-spot`）。只填配色方案會導致建置失敗。 |
 | `localizations` | 各語言的 name、description |
 | `githubRepos / extensionRepos` | 共 1 至 32 筆，id 須與資訊清單相同。 |
 | `stableOnly` | 每個來源可選填。設為 true 時僅在本站索引收錄穩定版本。 |

@@ -64,7 +64,9 @@ source.json がなければサイトのみスキップし、設定不正なら�
 | `author.name / email / url` | 発行者、ホバーで表示する公開メール、ホームページ |
 | `siteUrl / infoLink.url / infoLink.text` | サイトのルート、ボタンのリンク先と表示名 |
 | `bannerUrl / bannerDarkUrl / faviconUrl / faviconDarkUrl` | ライト・ダーク用のバナーとアイコン。website/ 配下のパスまたは HTTPS URL |
-| `theme.color / theme.variant` | シード色と配色。例は #6CB6FF と tonal-spot |
+| `theme` | 省略するか `{}` を指定すると、既定の `#6CB6FF` と `vibrant` が適用されます。 |
+| `theme.color` | 空でないテーマでは必須です。`#5AC4A3` のように 6 桁の 16 進数で指定します。 |
+| `theme.variant` | 任意です。色だけを指定すると `tonal-spot` が適用されます。配色だけを指定するとビルドに失敗します。 |
 | `localizations` | 言語タグ別の name、description |
 | `githubRepos / extensionRepos` | 取得元は合計 1～32 件。id はマニフェストと一致させます。 |
 | `stableOnly` | 取得元ごとに指定できます。true の場合は安定版のみをローカルの索引に公開します。 |

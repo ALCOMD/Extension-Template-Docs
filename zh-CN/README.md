@@ -64,7 +64,9 @@ SHA256SUMS.txt
 | `author.name / email / url` | 发布者、悬停时显示的公开联系邮箱、主页 |
 | `siteUrl / infoLink.url / infoLink.text` | 网站根地址、按钮链接及文字 |
 | `bannerUrl / bannerDarkUrl / faviconUrl / faviconDarkUrl` | 深浅横幅和图标，使用 website/ 相对路径或 HTTPS 地址 |
-| `theme.color / theme.variant` | 种子色与配色，例如 #6CB6FF 和 tonal-spot |
+| `theme` | 省略或填写 `{}` 时，使用默认种子色 `#6CB6FF` 和配色方案 `vibrant`。 |
+| `theme.color` | 主题对象非空时必填。使用六位十六进制种子色，例如 `#5AC4A3`。 |
+| `theme.variant` | 可选。只填颜色时使用调性点缀（`tonal-spot`）。只填配色方案会导致构建失败。 |
 | `localizations` | 各语言的 name、description |
 | `githubRepos / extensionRepos` | 共 1 至 32 项，id 须与清单一致。 |
 | `stableOnly` | 每个来源可选。设为 true 时仅在本站索引收录稳定版。 |

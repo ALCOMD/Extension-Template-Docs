@@ -64,7 +64,9 @@ source.json이 없으면 웹사이트만 건너뜁니다. 잘못된 설정은 �
 | `author.name / email / url` | 게시자, 마우스를 올리면 보이는 공개 이메일, 홈페이지 |
 | `siteUrl / infoLink.url / infoLink.text` | 사이트 루트, 버튼 주소와 이름 |
 | `bannerUrl / bannerDarkUrl / faviconUrl / faviconDarkUrl` | 밝은 테마와 어두운 테마의 배너와 아이콘. website/ 경로 또는 HTTPS 주소 |
-| `theme.color / theme.variant` | 기준 색과 팔레트. 예시 #6CB6FF 및 tonal-spot |
+| `theme` | 생략하거나 `{}`로 두면 기본값인 `#6CB6FF`와 `vibrant`를 사용합니다. |
+| `theme.color` | 테마 객체가 비어 있지 않으면 필수입니다. `#5AC4A3`과 같은 6자리 16진수 색상을 입력하세요. |
+| `theme.variant` | 선택 사항입니다. 색상만 지정하면 `tonal-spot`이 적용됩니다. 색상 없이 배색만 지정하면 빌드에 실패합니다. |
 | `localizations` | 언어 태그별 name 또는 description |
 | `githubRepos / extensionRepos` | 소스 총 1~32개. id는 매니페스트와 같아야 합니다. |
 | `stableOnly` | 소스별로 true를 지정하면 안정 버전만 자체 인덱스에 게시합니다. |

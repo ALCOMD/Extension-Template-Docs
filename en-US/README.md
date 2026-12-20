@@ -64,7 +64,9 @@ A missing source.json skips the website only. Invalid configuration fails. The s
 | `author.name / email / url` | Publisher, public contact email shown on hover, homepage |
 | `siteUrl / infoLink.url / infoLink.text` | Site root, button destination and label |
 | `bannerUrl / bannerDarkUrl / faviconUrl / faviconDarkUrl` | Light and dark banners and icons. Use paths under website/ or HTTPS URLs. |
-| `theme.color / theme.variant` | Seed color and Material palette, e.g. #6CB6FF and tonal-spot |
+| `theme` | Omit this field or use `{}` to keep the default `#6CB6FF` and `vibrant`. |
+| `theme.color` | Required in a nonempty theme. Use a six-digit hex color such as `#5AC4A3`. |
+| `theme.variant` | Optional. A color alone selects `tonal-spot`. A variant without a color fails the build. |
 | `localizations` | Locale → name and/or description |
 | `githubRepos / extensionRepos` | 1–32 source entries in total. Match id to the manifest. |
 | `stableOnly` | Optional per source. Set true to publish only stable versions through a local index. |
